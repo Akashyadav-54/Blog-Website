@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Warm Press - Local Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.png">
+</head>
+<body>
+  <header>
+    <h1>The Warm Press</h1>
+    <nav>
+      <ul>
+        <li><a href="#" id="nav-home" class="active">Home</a></li>
+        <li><a href="#" id="nav-all">All Posts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container" id="home">
+    <!-- Form -->
+    <div class="post-form-area">
+      <h2>Write a Post</h2>
+      <form id="postForm">
+        <label for="author">Author Name</label>
+        <input type="text" id="author" required />
+        <label for="title">Title</label>
+        <input type="text" id="title" required />
+        <label for="summary">Summary</label>
+        <textarea id="summary" required></textarea>
+        <label for="content">Content</label>
+        <textarea id="content" required></textarea>
+        <button type="submit" class="submit-button">Publish Post</button>
+      </form>
+    </div>
+
+    <!-- Posts -->
+    <div class="post-display-area">
+      <h2>Latest Posts</h2>
+      <div id="postsContainer"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
